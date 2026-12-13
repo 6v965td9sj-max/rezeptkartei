@@ -1,5 +1,5 @@
 // Offline-Cache. Bei jeder Änderung an der App VERSION erhöhen.
-const VERSION = 'v3';
+const VERSION = 'v4';
 const FILES = [
   './',
   'index.html',

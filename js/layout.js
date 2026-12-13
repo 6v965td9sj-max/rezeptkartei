@@ -220,6 +220,13 @@ function buildStreams(doc, r, s) {
   if (steps.length) {
     right.push(heading(L.labels.steps));
     steps.forEach((st, i) => {
+      // Zwischenüberschrift ("Für die Soße:") wie bei den Zutaten
+      if (isGroup(st)) {
+        const units = paragraph(st.replace(/^#+\s*/, '').replace(/:$/, ''), 'bold', i ? L.groupGap * s : 0);
+        units[units.length - 1].keep = true;
+        right.push(...units);
+        return;
+      }
       const units = paragraph(st, 'regular', i ? L.paragraphGap * s : 0);
       // keine einzelne Zeile eines Absatzes am Spaltenende/-anfang
       if (units.length > 2) units[units.length - 2].keep = true;

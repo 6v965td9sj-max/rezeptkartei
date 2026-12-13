@@ -257,7 +257,7 @@ async function renderEditor(id) {
     servings: h('input', { type: 'text', inputmode: 'numeric', placeholder: '4' }),
     difficulty: h('input', { type: 'text', list: 'difficulties', placeholder: 'simpel' }),
     ingredients: h('textarea', { rows: 8, placeholder: '200 g Mehl\n2 Eier\n1 Prise Salz\nFür die Soße:\n400 ml Sahne' }),
-    steps: h('textarea', { rows: 10, placeholder: 'Ein Absatz pro Zeile.' }),
+    steps: h('textarea', { rows: 10, placeholder: 'Ein Absatz pro Zeile.\nZwischenüberschrift mit Doppelpunkt, z. B. Für die Soße:' }),
     notes: h('textarea', { rows: 3, placeholder: 'Optional' }),
   };
 
